@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 
 <!-- towncrier release notes start -->
+## [0.7.8](https://github.com/damien-robotsix/robotsix-config/compare/v0.7.7...v0.7.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* CI: tag-gated Attest SBOM step fails — actions/attest called without predicate-path (20261101T094955Z-ci-failure-ci-on-v0-7-5-870c) ([#413](https://github.com/damien-robotsix/robotsix-config/issues/413)) ([aab7631](https://github.com/damien-robotsix/robotsix-config/commit/aab7631aa0fae224e9c287925830eb50b4a4e7a9))
+
 ## [0.7.7](https://github.com/damien-robotsix/robotsix-config/compare/v0.7.6...v0.7.7) (2026-11-27)
 
 
